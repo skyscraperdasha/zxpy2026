@@ -1,0 +1,2421 @@
+{
+  "global_config": {
+    "simulation_time_us": 35000000,
+    "default_link_bandwidth_gbps": 1,
+    "default_link_latency_us": 20,
+    "default_host_buffer_size_bytes": 16384,
+    "default_switch_buffer_size_bytes": 16384
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 1,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 2,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 3,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 4,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 5,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 6,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 7,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 8,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 9,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 10,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 11,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 12,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 13,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 14,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 15,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 16,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 17,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 18,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 19,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 20,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 21,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 22,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 23,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 24,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 25,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 26,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 27,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 28,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 29,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 30,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 31,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 32,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 33,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 34,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 35,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 36,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 37,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 38,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 39,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 40,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 41,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 42,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 43,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 44,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 45,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 46,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 47,
+      "type": "host",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 48,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 49,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 50,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 51,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 52,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 53,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 54,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 55,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 56,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 57,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 58,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 59,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 60,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 61,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 62,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 63,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 64,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 65,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 66,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 67,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 68,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 69,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 70,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 71,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 72,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 73,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 74,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 75,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 76,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 77,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 78,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 79,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 80,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 81,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 82,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 83,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 84,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 85,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 86,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 87,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 88,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 89,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 90,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 91,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 92,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 93,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 94,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 95,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 96,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 97,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 98,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 99,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 100,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 101,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 102,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 103,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 104,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 105,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 106,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 107,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 108,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 109,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 110,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    },
+    {
+      "id": 111,
+      "type": "switch",
+      "buffer_size_bytes": 16384
+    }
+  ],
+  "links": [
+    {
+      "id": 0,
+      "src": 0,
+      "dst": 48,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 1,
+      "src": 1,
+      "dst": 48,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 2,
+      "src": 2,
+      "dst": 49,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 3,
+      "src": 3,
+      "dst": 49,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 4,
+      "src": 4,
+      "dst": 50,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 5,
+      "src": 5,
+      "dst": 50,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 6,
+      "src": 6,
+      "dst": 51,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 7,
+      "src": 7,
+      "dst": 51,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 8,
+      "src": 8,
+      "dst": 52,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 9,
+      "src": 9,
+      "dst": 52,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 10,
+      "src": 10,
+      "dst": 53,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 11,
+      "src": 11,
+      "dst": 53,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 12,
+      "src": 12,
+      "dst": 54,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 13,
+      "src": 13,
+      "dst": 54,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 14,
+      "src": 14,
+      "dst": 55,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 15,
+      "src": 15,
+      "dst": 55,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 16,
+      "src": 16,
+      "dst": 56,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 17,
+      "src": 17,
+      "dst": 56,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 18,
+      "src": 18,
+      "dst": 57,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 19,
+      "src": 19,
+      "dst": 57,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 20,
+      "src": 20,
+      "dst": 58,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 21,
+      "src": 21,
+      "dst": 58,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 22,
+      "src": 22,
+      "dst": 59,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 23,
+      "src": 23,
+      "dst": 59,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 24,
+      "src": 24,
+      "dst": 60,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 25,
+      "src": 25,
+      "dst": 60,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 26,
+      "src": 26,
+      "dst": 61,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 27,
+      "src": 27,
+      "dst": 61,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 28,
+      "src": 28,
+      "dst": 62,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 29,
+      "src": 29,
+      "dst": 62,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 30,
+      "src": 30,
+      "dst": 63,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 31,
+      "src": 31,
+      "dst": 63,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 32,
+      "src": 32,
+      "dst": 64,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 33,
+      "src": 33,
+      "dst": 64,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 34,
+      "src": 34,
+      "dst": 65,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 35,
+      "src": 35,
+      "dst": 65,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 36,
+      "src": 36,
+      "dst": 66,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 37,
+      "src": 37,
+      "dst": 66,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 38,
+      "src": 38,
+      "dst": 67,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 39,
+      "src": 39,
+      "dst": 67,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 40,
+      "src": 40,
+      "dst": 68,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 41,
+      "src": 41,
+      "dst": 68,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 42,
+      "src": 42,
+      "dst": 69,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 43,
+      "src": 43,
+      "dst": 69,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 44,
+      "src": 44,
+      "dst": 70,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 45,
+      "src": 45,
+      "dst": 70,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 46,
+      "src": 46,
+      "dst": 71,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 47,
+      "src": 47,
+      "dst": 71,
+      "bandwidth_gbps": 1,
+      "latency_us": 8
+    },
+    {
+      "id": 48,
+      "src": 48,
+      "dst": 72,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 49,
+      "src": 48,
+      "dst": 75,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 50,
+      "src": 48,
+      "dst": 78,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 51,
+      "src": 48,
+      "dst": 81,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 52,
+      "src": 49,
+      "dst": 73,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 53,
+      "src": 49,
+      "dst": 76,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 54,
+      "src": 49,
+      "dst": 79,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 55,
+      "src": 49,
+      "dst": 82,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 56,
+      "src": 50,
+      "dst": 74,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 57,
+      "src": 50,
+      "dst": 77,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 58,
+      "src": 50,
+      "dst": 80,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 59,
+      "src": 50,
+      "dst": 83,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 60,
+      "src": 51,
+      "dst": 75,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 61,
+      "src": 51,
+      "dst": 78,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 62,
+      "src": 51,
+      "dst": 81,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 63,
+      "src": 51,
+      "dst": 84,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 64,
+      "src": 52,
+      "dst": 76,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 65,
+      "src": 52,
+      "dst": 79,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 66,
+      "src": 52,
+      "dst": 82,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 67,
+      "src": 52,
+      "dst": 85,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 68,
+      "src": 53,
+      "dst": 77,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 69,
+      "src": 53,
+      "dst": 80,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 70,
+      "src": 53,
+      "dst": 83,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 71,
+      "src": 53,
+      "dst": 86,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 72,
+      "src": 54,
+      "dst": 78,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 73,
+      "src": 54,
+      "dst": 81,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 74,
+      "src": 54,
+      "dst": 84,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 75,
+      "src": 54,
+      "dst": 87,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 76,
+      "src": 55,
+      "dst": 79,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 77,
+      "src": 55,
+      "dst": 82,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 78,
+      "src": 55,
+      "dst": 85,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 79,
+      "src": 55,
+      "dst": 72,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 80,
+      "src": 56,
+      "dst": 80,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 81,
+      "src": 56,
+      "dst": 83,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 82,
+      "src": 56,
+      "dst": 86,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 83,
+      "src": 56,
+      "dst": 73,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 84,
+      "src": 57,
+      "dst": 81,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 85,
+      "src": 57,
+      "dst": 84,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 86,
+      "src": 57,
+      "dst": 87,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 87,
+      "src": 57,
+      "dst": 74,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 88,
+      "src": 58,
+      "dst": 82,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 89,
+      "src": 58,
+      "dst": 85,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 90,
+      "src": 58,
+      "dst": 72,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 91,
+      "src": 58,
+      "dst": 75,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 92,
+      "src": 59,
+      "dst": 83,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 93,
+      "src": 59,
+      "dst": 86,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 94,
+      "src": 59,
+      "dst": 73,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 95,
+      "src": 59,
+      "dst": 76,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 96,
+      "src": 60,
+      "dst": 84,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 97,
+      "src": 60,
+      "dst": 87,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 98,
+      "src": 60,
+      "dst": 74,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 99,
+      "src": 60,
+      "dst": 77,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 100,
+      "src": 61,
+      "dst": 85,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 101,
+      "src": 61,
+      "dst": 72,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 102,
+      "src": 61,
+      "dst": 75,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 103,
+      "src": 61,
+      "dst": 78,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 104,
+      "src": 62,
+      "dst": 86,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 105,
+      "src": 62,
+      "dst": 73,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 106,
+      "src": 62,
+      "dst": 76,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 107,
+      "src": 62,
+      "dst": 79,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 108,
+      "src": 63,
+      "dst": 87,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 109,
+      "src": 63,
+      "dst": 74,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 110,
+      "src": 63,
+      "dst": 77,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 111,
+      "src": 63,
+      "dst": 80,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 112,
+      "src": 64,
+      "dst": 72,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 113,
+      "src": 64,
+      "dst": 75,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 114,
+      "src": 64,
+      "dst": 78,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 115,
+      "src": 64,
+      "dst": 81,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 116,
+      "src": 65,
+      "dst": 73,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 117,
+      "src": 65,
+      "dst": 76,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 118,
+      "src": 65,
+      "dst": 79,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 119,
+      "src": 65,
+      "dst": 82,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 120,
+      "src": 66,
+      "dst": 74,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 121,
+      "src": 66,
+      "dst": 77,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 122,
+      "src": 66,
+      "dst": 80,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 123,
+      "src": 66,
+      "dst": 83,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 124,
+      "src": 67,
+      "dst": 75,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 125,
+      "src": 67,
+      "dst": 78,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 126,
+      "src": 67,
+      "dst": 81,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 127,
+      "src": 67,
+      "dst": 84,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 128,
+      "src": 68,
+      "dst": 76,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 129,
+      "src": 68,
+      "dst": 79,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 130,
+      "src": 68,
+      "dst": 82,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 131,
+      "src": 68,
+      "dst": 85,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 132,
+      "src": 69,
+      "dst": 77,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 133,
+      "src": 69,
+      "dst": 80,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 134,
+      "src": 69,
+      "dst": 83,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 135,
+      "src": 69,
+      "dst": 86,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 136,
+      "src": 70,
+      "dst": 78,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 137,
+      "src": 70,
+      "dst": 81,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 138,
+      "src": 70,
+      "dst": 84,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 139,
+      "src": 70,
+      "dst": 87,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 140,
+      "src": 71,
+      "dst": 79,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 141,
+      "src": 71,
+      "dst": 82,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 142,
+      "src": 71,
+      "dst": 85,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 143,
+      "src": 71,
+      "dst": 72,
+      "bandwidth_gbps": 1,
+      "latency_us": 20
+    },
+    {
+      "id": 144,
+      "src": 72,
+      "dst": 88,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 145,
+      "src": 72,
+      "dst": 93,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 146,
+      "src": 72,
+      "dst": 98,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 147,
+      "src": 72,
+      "dst": 103,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 148,
+      "src": 72,
+      "dst": 108,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 149,
+      "src": 72,
+      "dst": 89,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 150,
+      "src": 73,
+      "dst": 90,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 151,
+      "src": 73,
+      "dst": 95,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 152,
+      "src": 73,
+      "dst": 100,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 153,
+      "src": 73,
+      "dst": 105,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 154,
+      "src": 73,
+      "dst": 110,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 155,
+      "src": 73,
+      "dst": 91,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 156,
+      "src": 74,
+      "dst": 92,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 157,
+      "src": 74,
+      "dst": 97,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 158,
+      "src": 74,
+      "dst": 102,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 159,
+      "src": 74,
+      "dst": 107,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 160,
+      "src": 74,
+      "dst": 88,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 161,
+      "src": 74,
+      "dst": 93,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 162,
+      "src": 75,
+      "dst": 94,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 163,
+      "src": 75,
+      "dst": 99,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 164,
+      "src": 75,
+      "dst": 104,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 165,
+      "src": 75,
+      "dst": 109,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 166,
+      "src": 75,
+      "dst": 90,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 167,
+      "src": 75,
+      "dst": 95,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 168,
+      "src": 76,
+      "dst": 96,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 169,
+      "src": 76,
+      "dst": 101,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 170,
+      "src": 76,
+      "dst": 106,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 171,
+      "src": 76,
+      "dst": 111,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 172,
+      "src": 76,
+      "dst": 92,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 173,
+      "src": 76,
+      "dst": 97,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 174,
+      "src": 77,
+      "dst": 98,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 175,
+      "src": 77,
+      "dst": 103,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 176,
+      "src": 77,
+      "dst": 108,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 177,
+      "src": 77,
+      "dst": 89,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 178,
+      "src": 77,
+      "dst": 94,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 179,
+      "src": 77,
+      "dst": 99,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 180,
+      "src": 78,
+      "dst": 100,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 181,
+      "src": 78,
+      "dst": 105,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 182,
+      "src": 78,
+      "dst": 110,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 183,
+      "src": 78,
+      "dst": 91,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 184,
+      "src": 78,
+      "dst": 96,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 185,
+      "src": 78,
+      "dst": 101,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 186,
+      "src": 79,
+      "dst": 102,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 187,
+      "src": 79,
+      "dst": 107,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 188,
+      "src": 79,
+      "dst": 88,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 189,
+      "src": 79,
+      "dst": 93,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 190,
+      "src": 79,
+      "dst": 98,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 191,
+      "src": 79,
+      "dst": 103,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 192,
+      "src": 80,
+      "dst": 104,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 193,
+      "src": 80,
+      "dst": 109,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 194,
+      "src": 80,
+      "dst": 90,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 195,
+      "src": 80,
+      "dst": 95,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 196,
+      "src": 80,
+      "dst": 100,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 197,
+      "src": 80,
+      "dst": 105,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 198,
+      "src": 81,
+      "dst": 106,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 199,
+      "src": 81,
+      "dst": 111,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 200,
+      "src": 81,
+      "dst": 92,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 201,
+      "src": 81,
+      "dst": 97,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 202,
+      "src": 81,
+      "dst": 102,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 203,
+      "src": 81,
+      "dst": 107,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 204,
+      "src": 82,
+      "dst": 108,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 205,
+      "src": 82,
+      "dst": 89,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 206,
+      "src": 82,
+      "dst": 94,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 207,
+      "src": 82,
+      "dst": 99,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 208,
+      "src": 82,
+      "dst": 104,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 209,
+      "src": 82,
+      "dst": 109,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 210,
+      "src": 83,
+      "dst": 110,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 211,
+      "src": 83,
+      "dst": 91,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 212,
+      "src": 83,
+      "dst": 96,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 213,
+      "src": 83,
+      "dst": 101,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 214,
+      "src": 83,
+      "dst": 106,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 215,
+      "src": 83,
+      "dst": 111,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 216,
+      "src": 84,
+      "dst": 88,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 217,
+      "src": 84,
+      "dst": 93,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 218,
+      "src": 84,
+      "dst": 98,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 219,
+      "src": 84,
+      "dst": 103,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 220,
+      "src": 84,
+      "dst": 108,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 221,
+      "src": 84,
+      "dst": 89,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 222,
+      "src": 85,
+      "dst": 90,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 223,
+      "src": 85,
+      "dst": 95,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 224,
+      "src": 85,
+      "dst": 100,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 225,
+      "src": 85,
+      "dst": 105,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 226,
+      "src": 85,
+      "dst": 110,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 227,
+      "src": 85,
+      "dst": 91,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 228,
+      "src": 86,
+      "dst": 92,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 229,
+      "src": 86,
+      "dst": 97,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 230,
+      "src": 86,
+      "dst": 102,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 231,
+      "src": 86,
+      "dst": 107,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 232,
+      "src": 86,
+      "dst": 88,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 233,
+      "src": 86,
+      "dst": 93,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 234,
+      "src": 87,
+      "dst": 94,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 235,
+      "src": 87,
+      "dst": 99,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 236,
+      "src": 87,
+      "dst": 104,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 237,
+      "src": 87,
+      "dst": 109,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 238,
+      "src": 87,
+      "dst": 90,
+      "bandwidth_gbps": 1,
+      "latency_us": 48
+    },
+    {
+      "id": 239,
+      "src": 87,
+      "dst": 95,
+      "bandwidth_gbps": 1,
+      "latency_us": 32
+    },
+    {
+      "id": 240,
+      "src": 88,
+      "dst": 89,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 241,
+      "src": 89,
+      "dst": 90,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 242,
+      "src": 90,
+      "dst": 91,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 243,
+      "src": 91,
+      "dst": 92,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 244,
+      "src": 92,
+      "dst": 93,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 245,
+      "src": 93,
+      "dst": 94,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 246,
+      "src": 94,
+      "dst": 95,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 247,
+      "src": 95,
+      "dst": 96,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 248,
+      "src": 96,
+      "dst": 97,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 249,
+      "src": 97,
+      "dst": 98,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 250,
+      "src": 98,
+      "dst": 99,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 251,
+      "src": 99,
+      "dst": 100,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 252,
+      "src": 100,
+      "dst": 101,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 253,
+      "src": 101,
+      "dst": 102,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 254,
+      "src": 102,
+      "dst": 103,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 255,
+      "src": 103,
+      "dst": 104,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 256,
+      "src": 104,
+      "dst": 105,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 257,
+      "src": 105,
+      "dst": 106,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 258,
+      "src": 106,
+      "dst": 107,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 259,
+      "src": 107,
+      "dst": 108,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 260,
+      "src": 108,
+      "dst": 109,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 261,
+      "src": 109,
+      "dst": 110,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 262,
+      "src": 110,
+      "dst": 111,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    },
+    {
+      "id": 263,
+      "src": 111,
+      "dst": 88,
+      "bandwidth_gbps": 1,
+      "latency_us": 60
+    }
+  ]
+}
